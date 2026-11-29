@@ -1,1 +1,8 @@
-404: Not Found
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+*.bak
+*~
+.DS_Store
+Thumbs.db
